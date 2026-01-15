@@ -41,11 +41,11 @@ PORT=3001
 # How to Run the Project
 
 1. Install dependencies
-   npm install express mongodb dotenv
+   - npm install express mongodb dotenv
 2. Start the server
-   node server.js
+   - node server.js
 3. Open a browser and visit
-   http://localhost:3001
+   - http://localhost:3001
    If the database connection is successful, the server will return:
    { "message": "Successfully connected to the database!" }
 
